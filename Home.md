@@ -21,7 +21,7 @@ The abstract Decorator class 'MomoDecorator' created by inheriting from 'Momo' i
 
 ![momodecorator](https://user-images.githubusercontent.com/6056609/43311583-7dbfb246-91a8-11e8-8899-0c486a1c3a80.png)
 
-* The Decorator pattern is implemented with C++11 code. This code explains how the Momo objects are decorated at runtime without changing there behaviour? Following driver code creates VegMomo, NonVeg Momos and decorates these objects.
+* The Decorator pattern is implemented with C++11 features. This code explains how the Momo objects are decorated at runtime without changing there behaviour? Following driver code creates VegMomo, NonVeg Momos and decorates these objects.
 
 * Driver code for Momo Store
 ```C
