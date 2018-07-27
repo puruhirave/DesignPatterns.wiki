@@ -53,6 +53,7 @@ int main()
     return 0;
 }
 ```
+Link to source code: https://github.com/puruhirave/DesignPatterns/tree/master/Structural%20Patterns/Decorator
 
 ![objects](https://user-images.githubusercontent.com/6056609/43304796-131678c2-9193-11e8-9546-22b2d7fb26c5.png)
 
